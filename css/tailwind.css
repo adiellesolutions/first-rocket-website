@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Colors */
+  --color-primary: #FFB6C1; /* light-pink - Core kawaii brand emotion */
+  --color-primary-50: #FFF0F3; /* lightest pink */
+  --color-primary-100: #FFE4E8; /* very light pink */
+  --color-primary-200: #FFCCD5; /* light pink variant */
+  --color-primary-300: #FFB6C1; /* primary pink */
+  --color-primary-400: #FF9FAD; /* medium pink */
+  --color-primary-500: #FF8899; /* deeper pink */
+  --color-primary-600: #E6739F; /* darker pink */
+  --color-primary-700: #CC5E85; /* deep pink */
+  
+  /* Secondary Colors */
+  --color-secondary: #E6E6FA; /* lavender - Supporting calm */
+  --color-secondary-50: #F8F8FF; /* ghost white */
+  --color-secondary-100: #F0F0FF; /* very light lavender */
+  --color-secondary-200: #E6E6FA; /* lavender */
+  --color-secondary-300: #DCDCF7; /* medium lavender */
+  --color-secondary-400: #D2D2F4; /* deeper lavender */
+  --color-secondary-500: #C8C8F1; /* dark lavender */
+  --color-secondary-600: #B4B4E8; /* darker lavender */
+  
+  /* Accent Colors */
+  --color-accent: #98FB98; /* pale-green - Success moments */
+  --color-accent-50: #F0FFF0; /* honeydew */
+  --color-accent-100: #E8FFE8; /* very light green */
+  --color-accent-200: #D0FFD0; /* light green */
+  --color-accent-300: #98FB98; /* pale green */
+  --color-accent-400: #90EE90; /* light green */
+  --color-accent-500: #7FDD7F; /* medium green */
+  --color-accent-600: #6ECC6E; /* darker green */
+  
+  /* Background Colors */
+  --color-background: #FFF8F0; /* cream - Soft content canvas */
+  --color-surface: #F8F8FF; /* ghost-white - Subtle card depth */
+  
+  /* Text Colors */
+  --color-text-primary: #4A4A4A; /* charcoal-gray - Extended reading comfort */
+  --color-text-secondary: #8B8B8B; /* medium-gray - Clear hierarchy */
+  
+  /* Status Colors */
+  --color-success: #90EE90; /* light-green - Positive reinforcement */
+  --color-warning: #FFE4B5; /* moccasin - Gentle urgency */
+  --color-error: #FFA07A; /* light-salmon - Helpful concern */
+  
+  /* Shadow Variables */
+  --shadow-kawaii: 0 4px 20px rgba(255, 182, 193, 0.15);
+  --shadow-soft: 0 2px 10px rgba(255, 182, 193, 0.1);
+  --shadow-gentle: 0 1px 5px rgba(255, 182, 193, 0.08);
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 600;
+  }
+  
+  .font-accent {
+    font-family: 'Caveat', cursive;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-full font-quicksand font-semibold transition-all duration-300 ease-out hover:shadow-kawaii hover:scale-105;
+  }
+  
+  .btn-secondary {
+    @apply bg-secondary text-text-primary px-6 py-3 rounded-full font-quicksand font-semibold transition-all duration-300 ease-out hover:shadow-soft;
+  }
+  
+  .card-kawaii {
+    @apply bg-surface rounded-2xl p-6 transition-all duration-300 ease-out hover:shadow-kawaii;
+  }
+  
+  .input-kawaii {
+    @apply bg-surface border border-secondary-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300;
+  }
+  
+  .text-gradient-primary {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .bg-gradient-kawaii {
+    background: linear-gradient(135deg, var(--color-primary-100), var(--color-secondary-100), var(--color-accent-100));
+  }
+  
+  .sparkle-animation {
+    animation: sparkle 400ms ease-out;
+  }
+  
+  @keyframes sparkle {
+    0% { transform: scale(1) rotate(0deg); }
+    50% { transform: scale(1.1) rotate(180deg); }
+    100% { transform: scale(1) rotate(360deg); }
+  }
+}
+
+@layer utilities {
+  .shadow-kawaii {
+    box-shadow: var(--shadow-kawaii);
+  }
+  
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-gentle {
+    box-shadow: var(--shadow-gentle);
+  }
+}

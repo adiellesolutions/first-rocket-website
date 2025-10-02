@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop - Digital Sanctuary | Kawaii Courses & Curated Products</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="Discover beautiful study guides, productivity tools, and curated lifestyle products at Digital Sanctuary. Transform your daily routines with kawaii-inspired resources." />
+    <meta property="og:title" content="Shop - Digital Sanctuary | Kawaii Courses & Curated Products" />
+    <meta property="og:description" content="Beautiful study guides, productivity tools, and curated lifestyle products for aesthetic living." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?q=80&w=2926&auto=format&fit=crop&ixlib=rb-4.0.3" />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fdigitalsa1182back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background font-inter">
+    <!-- Floating Navigation -->
+    <nav class="fixed top-6 left-1/2 transform -translate-x-1/2 z-50 bg-surface/80 backdrop-blur-kawaii rounded-full px-6 py-3 shadow-kawaii">
+        <div class="flex items-center space-x-6">
+            <a href="homepage.html" class="text-text-secondary hover:text-primary transition-all duration-300 font-quicksand">
+                <span class="hidden sm:inline">Home</span>
+                <span class="sm:hidden">🏠</span>
+            </a>
+            <a href="about.html" class="text-text-secondary hover:text-primary transition-all duration-300 font-quicksand">
+                <span class="hidden sm:inline">About</span>
+                <span class="sm:hidden">✨</span>
+            </a>
+            <a href="blog_post.html" class="text-text-secondary hover:text-primary transition-all duration-300 font-quicksand">
+                <span class="hidden sm:inline">Blog</span>
+                <span class="sm:hidden">📝</span>
+            </a>
+            <a href="shop.html" class="text-primary hover:text-primary-600 transition-all duration-300 font-quicksand font-semibold">
+                <span class="hidden sm:inline">Shop</span>
+                <span class="sm:hidden">🛍️</span>
+            </a>
+            <a href="travel_post.html" class="text-text-secondary hover:text-primary transition-all duration-300 font-quicksand">
+                <span class="hidden sm:inline">Travel</span>
+                <span class="sm:hidden">✈️</span>
+            </a>
+            <a href="gallery.html" class="text-text-secondary hover:text-primary transition-all duration-300 font-quicksand">
+                <span class="hidden sm:inline">Gallery</span>
+                <span class="sm:hidden">📸</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 bg-gradient-kawaii relative overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-20 left-10 w-16 h-16 bg-primary-200 rounded-full opacity-60 animate-gentle-bounce"></div>
+        <div class="absolute top-40 right-20 w-12 h-12 bg-accent-200 rounded-full opacity-50 animate-gentle-bounce" style="animation-delay: 0.5s;"></div>
+        <div class="absolute bottom-10 left-1/4 w-8 h-8 bg-secondary-300 rounded-full opacity-40 animate-gentle-bounce" style="animation-delay: 1s;"></div>
+        
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-5xl md:text-6xl font-quicksand font-bold text-gradient-primary mb-6 leading-tight">
+                    Kawaii Shop
+                </h1>
+                <p class="text-xl md:text-2xl text-text-secondary mb-8 font-quicksand">
+                    Curated products & courses for your aesthetic lifestyle ✨
+                </p>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto mb-10 leading-relaxed">
+                    Transform your daily routines with beautiful study guides, productivity tools, 
+                    and carefully selected products that make self-improvement feel magical.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Filter Section -->
+    <section class="py-8 bg-surface">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="flex flex-col md:flex-row gap-4 items-center justify-between">
+                    <!-- Search Bar -->
+                    <div class="relative flex-1 max-w-md">
+                        <input type="text" id="searchInput" placeholder="Search products..." class="input-kawaii w-full pl-12 pr-4" />
+                        <div class="absolute left-4 top-1/2 transform -translate-y-1/2 text-text-secondary">
+                            🔍
+                        </div>
+                    </div>
+                    
+                    <!-- Filter Buttons -->
+                    <div class="flex flex-wrap gap-3">
+                        <button onclick="filterProducts('all')" class="filter-btn active bg-primary text-white px-4 py-2 rounded-full font-quicksand font-semibold transition-all duration-300">
+                            All Products
+                        </button>
+                        <button onclick="filterProducts('courses')" class="filter-btn bg-secondary text-text-primary px-4 py-2 rounded-full font-quicksand font-semibold transition-all duration-300 hover:bg-secondary-300">
+                            Courses
+                        </button>
+                        <button onclick="filterProducts('templates')" class="filter-btn bg-secondary text-text-primary px-4 py-2 rounded-full font-quicksand font-semibold transition-all duration-300 hover:bg-secondary-300">
+                            Templates
+                        </button>
+                        <button onclick="filterProducts('affiliates')" class="filter-btn bg-secondary text-text-primary px-4 py-2 rounded-full font-quicksand font-semibold transition-all duration-300 hover:bg-secondary-300">
+                            Curated Finds
+                        </button>
+                    </div>
+                    
+                    <!-- Reset Filter -->
+                    <button onclick="resetFilters()" class="text-text-secondary hover:text-primary transition-colors duration-300 font-quicksand">
+                        Reset 🔄
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="py-16 bg-background">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-quicksand font-bold text-gradient-primary mb-4">
+                        Featured Products
+                    </h2>
+                    <p class="text-lg text-text-secondary">
+                        Handpicked favorites that transform your daily routines
+                    </p>
+                </div>
+
+                <!-- Products Grid -->
+                <div id="productsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Course Product 1 -->
+                    <div class="product-card card-kawaii group cursor-pointer transform hover:scale-105 transition-all duration-300" data-category="courses">
+                        <div class="relative overflow-hidden rounded-kawaii mb-6">
+                            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Kawaii Study System Course" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=2940'; this.onerror=null;" />
+                            <div class="absolute top-4 left-4 bg-primary text-white px-3 py-1 rounded-full text-sm font-quicksand">
+                                Course
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <button onclick="toggleWishlist(this)" class="wishlist-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-white transition-colors duration-300">
+                                    🤍
+                                </button>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <h3 class="text-xl font-quicksand font-bold text-text-primary mb-2">Kawaii Study System</h3>
+                            <p class="text-text-secondary mb-3 text-sm">
+                                Transform your study routine with aesthetic planning methods, cute note-taking templates, and productivity systems that make learning feel magical.
+                            </p>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-2xl font-quicksand font-bold text-primary">$47</span>
+                                <div class="flex items-center text-sm text-text-secondary">
+                                    ⭐ 4.9 (127 reviews)
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-primary-100 text-primary px-2 py-1 rounded-full text-xs font-quicksand">Study Tips</span>
+                                <span class="bg-accent-100 text-accent-600 px-2 py-1 rounded-full text-xs font-quicksand">Templates</span>
+                                <span class="bg-secondary-100 text-secondary-600 px-2 py-1 rounded-full text-xs font-quicksand">Productivity</span>
+                            </div>
+                        </div>
+                        <button onclick="window.open('https://example.com/kawaii-study-system', '_blank')" class="btn-primary w-full group-hover:shadow-kawaii">
+                            Get Course ✨
+                        </button>
+                    </div>
+
+                    <!-- Template Product 1 -->
+                    <div class="product-card card-kawaii group cursor-pointer transform hover:scale-105 transition-all duration-300" data-category="templates">
+                        <div class="relative overflow-hidden rounded-kawaii mb-6">
+                            <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Aesthetic Planner Templates" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/6373478/pexels-photo-6373478.jpeg?auto=compress&cs=tinysrgb&w=2940'; this.onerror=null;" />
+                            <div class="absolute top-4 left-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-quicksand">
+                                Template
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <button onclick="toggleWishlist(this)" class="wishlist-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-white transition-colors duration-300">
+                                    🤍
+                                </button>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <h3 class="text-xl font-quicksand font-bold text-text-primary mb-2">Aesthetic Planner Pack</h3>
+                            <p class="text-text-secondary mb-3 text-sm">
+                                50+ beautiful planner templates including daily schedules, habit trackers, goal setting pages, and mood boards in kawaii pastel designs.
+                            </p>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-2xl font-quicksand font-bold text-primary">$19</span>
+                                <div class="flex items-center text-sm text-text-secondary">
+                                    ⭐ 4.8 (89 reviews)
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-primary-100 text-primary px-2 py-1 rounded-full text-xs font-quicksand">Planning</span>
+                                <span class="bg-accent-100 text-accent-600 px-2 py-1 rounded-full text-xs font-quicksand">Digital</span>
+                                <span class="bg-secondary-100 text-secondary-600 px-2 py-1 rounded-full text-xs font-quicksand">Printable</span>
+                            </div>
+                        </div>
+                        <button onclick="window.open('https://example.com/aesthetic-planner-pack', '_blank')" class="btn-primary w-full group-hover:shadow-kawaii">
+                            Download Now 📝
+                        </button>
+                    </div>
+
+                    <!-- Affiliate Product 1 -->
+                    <div class="product-card card-kawaii group cursor-pointer transform hover:scale-105 transition-all duration-300" data-category="affiliates">
+                        <div class="relative overflow-hidden rounded-kawaii mb-6">
+                            <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?q=80&w=2926&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Kawaii Desk Accessories" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2017/03/13/17/26/ecommerce-2140603_1280.jpg'; this.onerror=null;" />
+                            <div class="absolute top-4 left-4 bg-secondary-400 text-white px-3 py-1 rounded-full text-sm font-quicksand">
+                                Curated
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <button onclick="toggleWishlist(this)" class="wishlist-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-white transition-colors duration-300">
+                                    🤍
+                                </button>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <h3 class="text-xl font-quicksand font-bold text-text-primary mb-2">Kawaii Desk Set</h3>
+                            <p class="text-text-secondary mb-3 text-sm">
+                                Complete your aesthetic workspace with this adorable desk accessory set featuring pastel organizers, cute pen holders, and motivational sticky notes.
+                            </p>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-2xl font-quicksand font-bold text-primary">$34</span>
+                                <div class="flex items-center text-sm text-text-secondary">
+                                    ⭐ 4.7 (156 reviews)
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-primary-100 text-primary px-2 py-1 rounded-full text-xs font-quicksand">Workspace</span>
+                                <span class="bg-accent-100 text-accent-600 px-2 py-1 rounded-full text-xs font-quicksand">Aesthetic</span>
+                                <span class="bg-secondary-100 text-secondary-600 px-2 py-1 rounded-full text-xs font-quicksand">Organization</span>
+                            </div>
+                            <div class="text-xs text-text-secondary mb-3 italic">
+                                *Affiliate link - I earn a small commission at no extra cost to you 💕
+                            </div>
+                        </div>
+                        <button onclick="window.open('https://example.com/kawaii-desk-set', '_blank')" class="btn-primary w-full group-hover:shadow-kawaii">
+                            Shop Now 🛍️
+                        </button>
+                    </div>
+
+                    <!-- Course Product 2 -->
+                    <div class="product-card card-kawaii group cursor-pointer transform hover:scale-105 transition-all duration-300" data-category="courses">
+                        <div class="relative overflow-hidden rounded-kawaii mb-6">
+                            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2942&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Glow Up Guide Course" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=2942'; this.onerror=null;" />
+                            <div class="absolute top-4 left-4 bg-primary text-white px-3 py-1 rounded-full text-sm font-quicksand">
+                                Course
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <button onclick="toggleWishlist(this)" class="wishlist-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-white transition-colors duration-300">
+                                    🤍
+                                </button>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <h3 class="text-xl font-quicksand font-bold text-text-primary mb-2">Gentle Glow Up Guide</h3>
+                            <p class="text-text-secondary mb-3 text-sm">
+                                A comprehensive 30-day transformation program focusing on mindset, habits, and aesthetic lifestyle changes that create lasting positive impact.
+                            </p>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-2xl font-quicksand font-bold text-primary">$67</span>
+                                <div class="flex items-center text-sm text-text-secondary">
+                                    ⭐ 4.9 (203 reviews)
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-primary-100 text-primary px-2 py-1 rounded-full text-xs font-quicksand">Lifestyle</span>
+                                <span class="bg-accent-100 text-accent-600 px-2 py-1 rounded-full text-xs font-quicksand">Self-Care</span>
+                                <span class="bg-secondary-100 text-secondary-600 px-2 py-1 rounded-full text-xs font-quicksand">Mindset</span>
+                            </div>
+                        </div>
+                        <button onclick="window.open('https://example.com/gentle-glow-up-guide', '_blank')" class="btn-primary w-full group-hover:shadow-kawaii">
+                            Start Glowing ✨
+                        </button>
+                    </div>
+
+                    <!-- Template Product 2 -->
+                    <div class="product-card card-kawaii group cursor-pointer transform hover:scale-105 transition-all duration-300" data-category="templates">
+                        <div class="relative overflow-hidden rounded-kawaii mb-6">
+                            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?q=80&w=2835&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Travel Planning Templates" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1371360/pexels-photo-1371360.jpeg?auto=compress&cs=tinysrgb&w=2835'; this.onerror=null;" />
+                            <div class="absolute top-4 left-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-quicksand">
+                                Template
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <button onclick="toggleWishlist(this)" class="wishlist-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-white transition-colors duration-300">
+                                    🤍
+                                </button>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <h3 class="text-xl font-quicksand font-bold text-text-primary mb-2">Travel Itinerary Kit</h3>
+                            <p class="text-text-secondary mb-3 text-sm">
+                                Complete travel planning templates including budget trackers, packing lists, itinerary planners, and memory journals in beautiful kawaii designs.
+                            </p>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-2xl font-quicksand font-bold text-primary">$24</span>
+                                <div class="flex items-center text-sm text-text-secondary">
+                                    ⭐ 4.8 (67 reviews)
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-primary-100 text-primary px-2 py-1 rounded-full text-xs font-quicksand">Travel</span>
+                                <span class="bg-accent-100 text-accent-600 px-2 py-1 rounded-full text-xs font-quicksand">Planning</span>
+                                <span class="bg-secondary-100 text-secondary-600 px-2 py-1 rounded-full text-xs font-quicksand">Organization</span>
+                            </div>
+                        </div>
+                        <button onclick="window.open('https://example.com/travel-itinerary-kit', '_blank')" class="btn-primary w-full group-hover:shadow-kawaii">
+                            Plan Your Trip ✈️
+                        </button>
+                    </div>
+
+                    <!-- Affiliate Product 2 -->
+                    <div class="product-card card-kawaii group cursor-pointer transform hover:scale-105 transition-all duration-300" data-category="affiliates">
+                        <div class="relative overflow-hidden rounded-kawaii mb-6">
+                            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Aesthetic Stationery Set" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2016/01/09/18/27/camera-1130731_1280.jpg'; this.onerror=null;" />
+                            <div class="absolute top-4 left-4 bg-secondary-400 text-white px-3 py-1 rounded-full text-sm font-quicksand">
+                                Curated
+                            </div>
+                            <div class="absolute top-4 right-4">
+                                <button onclick="toggleWishlist(this)" class="wishlist-btn w-8 h-8 bg-white/80 rounded-full flex items-center justify-center hover:bg-white transition-colors duration-300">
+                                    🤍
+                                </button>
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <h3 class="text-xl font-quicksand font-bold text-text-primary mb-2">Pastel Stationery Bundle</h3>
+                            <p class="text-text-secondary mb-3 text-sm">
+                                Premium kawaii stationery collection featuring gel pens, washi tape, sticky notes, and notebooks in soft pastel colors perfect for journaling and planning.
+                            </p>
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-2xl font-quicksand font-bold text-primary">$28</span>
+                                <div class="flex items-center text-sm text-text-secondary">
+                                    ⭐ 4.9 (234 reviews)
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-primary-100 text-primary px-2 py-1 rounded-full text-xs font-quicksand">Stationery</span>
+                                <span class="bg-accent-100 text-accent-600 px-2 py-1 rounded-full text-xs font-quicksand">Journaling</span>
+                                <span class="bg-secondary-100 text-secondary-600 px-2 py-1 rounded-full text-xs font-quicksand">Kawaii</span>
+                            </div>
+                            <div class="text-xs text-text-secondary mb-3 italic">
+                                *Affiliate link - I earn a small commission at no extra cost to you 💕
+                            </div>
+                        </div>
+                        <button onclick="window.open('https://example.com/pastel-stationery-bundle', '_blank')" class="btn-primary w-full group-hover:shadow-kawaii">
+                            Get Bundle 📝
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Load More Button -->
+                <div class="text-center mt-12">
+                    <button onclick="loadMoreProducts()" class="btn-secondary px-8 py-3 inline-flex items-center space-x-2">
+                        <span>Load More Products</span>
+                        <span>✨</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-surface">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-quicksand font-bold text-gradient-primary mb-4">
+                        What Our Community Says
+                    </h2>
+                    <p class="text-lg text-text-secondary">
+                        Real transformations from our kawaii sanctuary family
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="card-kawaii">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?q=80&w=2787&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Customer testimonial" class="w-full h-full object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=2787'; this.onerror=null;" />
+                            </div>
+                            <div>
+                                <h4 class="font-quicksand font-semibold text-text-primary">Emma K.</h4>
+                                <div class="text-sm text-text-secondary">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <p class="text-text-secondary italic">
+                            "The Kawaii Study System completely transformed my productivity! My study space is now so aesthetic and organized, and I actually look forward to studying every day. The templates are gorgeous and so practical!"
+                        </p>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="card-kawaii">
+                        <div class="flex items-center mb-4">
+                            <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=2888&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Customer testimonial" class="w-full h-full object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=2888'; this.onerror=null;" />
+                            </div>
+                            <div>
+                                <h4 class="font-quicksand font-semibold text-text-primary">Mia L.</h4>
+                                <div class="text-sm text-text-secondary">⭐⭐⭐⭐⭐</div>
+                            </div>
+                        </div>
+                        <p class="text-text-secondary italic">
+                            "Sarah's travel templates saved my Europe trip! Everything was so well organized and the aesthetic planning made the whole experience even more magical. Highly recommend!"
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishlist Sidebar -->
+    <div id="wishlistSidebar" class="fixed right-0 top-0 h-full w-80 bg-surface shadow-kawaii transform translate-x-full transition-transform duration-300 z-50">
+        <div class="p-6">
+            <div class="flex items-center justify-between mb-6">
+                <h3 class="text-xl font-quicksand font-bold text-text-primary">My Wishlist 💕</h3>
+                <button onclick="toggleWishlistSidebar()" class="text-text-secondary hover:text-primary">
+                    ✕
+                </button>
+            </div>
+            <div id="wishlistItems" class="space-y-4">
+                <p class="text-text-secondary text-center py-8">
+                    Your wishlist is empty. Start adding products you love! ✨
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wishlist Overlay -->
+    <div id="wishlistOverlay" class="fixed inset-0 bg-black/50 opacity-0 invisible transition-all duration-300 z-40" onclick="toggleWishlistSidebar()"></div>
+
+    <!-- Footer -->
+    <footer class="bg-surface py-12">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <div class="mb-6">
+                    <h3 class="text-2xl font-quicksand font-bold text-gradient-primary mb-2">Digital Sanctuary</h3>
+                    <p class="text-text-secondary">Where gentle growth meets aesthetic living</p>
+                </div>
+                
+                <!-- Social Links -->
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="javascript:void(0)" class="text-2xl hover:text-primary transition-colors duration-300">📧</a>
+                    <a href="javascript:void(0)" class="text-2xl hover:text-primary transition-colors duration-300">📱</a>
+                    <a href="javascript:void(0)" class="text-2xl hover:text-primary transition-colors duration-300">🐦</a>
+                    <a href="javascript:void(0)" class="text-2xl hover:text-primary transition-colors duration-300">📷</a>
+                </div>
+                
+                <!-- Footer Navigation -->
+                <div class="flex flex-wrap justify-center space-x-6 mb-8 text-sm">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Home</a>
+                    <a href="about.html" class="text-text-secondary hover:text-primary transition-colors duration-300">About</a>
+                    <a href="blog_post.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Blog</a>
+                    <a href="shop.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Shop</a>
+                    <a href="travel_post.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Travel</a>
+                    <a href="gallery.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Gallery</a>
+                </div>
+                
+                <!-- Affiliate Disclosure -->
+                <div class="bg-primary-50 rounded-kawaii p-4 mb-6 text-sm text-text-secondary">
+                    <p class="font-quicksand font-semibold mb-2">💕 Affiliate Disclosure</p>
+                    <p>Some links on this page are affiliate links, which means I may earn a small commission at no extra cost to you. I only recommend products I genuinely love and use myself. Your support helps keep this kawaii sanctuary running!</p>
+                </div>
+                
+                <div class="border-t border-secondary-200 pt-6">
+                    <p class="text-text-secondary text-sm">
+                        © 2025 Digital Sanctuary. Made with 💕 and lots of kawaii energy.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="fixed bottom-6 right-6 flex flex-col space-y-3 z-40">
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="w-12 h-12 bg-primary text-white rounded-full shadow-kawaii hover:shadow-soft transition-all duration-300 flex items-center justify-center text-lg hover:scale-110">
+            ⬆️
+        </button>
+        <button onclick="toggleWishlistSidebar()" class="w-12 h-12 bg-accent text-white rounded-full shadow-kawaii hover:shadow-soft transition-all duration-300 flex items-center justify-center text-lg hover:scale-110 relative">
+            💕
+            <span id="wishlistCount" class="absolute -top-2 -right-2 bg-primary text-white text-xs rounded-full w-5 h-5 flex items-center justify-center hidden">0</span>
+        </button>
+    </div>
+
+    <script>
+        // Product filtering functionality
+        function filterProducts(category) {
+            const products = document.querySelectorAll('.product-card');
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            
+            // Update active filter button
+            filterBtns.forEach(btn => {
+                btn.classList.remove('active', 'bg-primary', 'text-white');
+                btn.classList.add('bg-secondary', 'text-text-primary');
+            });
+            
+            event.target.classList.add('active', 'bg-primary', 'text-white');
+            event.target.classList.remove('bg-secondary', 'text-text-primary');
+            
+            // Filter products
+            products.forEach(product => {
+                if (category === 'all' || product.dataset.category === category) {
+                    product.style.display = 'block';
+                    product.classList.add('animate-fade-in');
+                } else {
+                    product.style.display = 'none';
+                }
+            });
+        }
+
+        // Search functionality
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            const products = document.querySelectorAll('.product-card');
+            
+            products.forEach(product => {
+                const title = product.querySelector('h3').textContent.toLowerCase();
+                const description = product.querySelector('p').textContent.toLowerCase();
+                
+                if (title.includes(searchTerm) || description.includes(searchTerm)) {
+                    product.style.display = 'block';
+                } else {
+                    product.style.display = 'none';
+                }
+            });
+        });
+
+        // Reset filters
+        function resetFilters() {
+            document.getElementById('searchInput').value = '';
+            filterProducts('all');
+            
+            // Reset active filter button
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            filterBtns.forEach(btn => {
+                btn.classList.remove('active', 'bg-primary', 'text-white');
+                btn.classList.add('bg-secondary', 'text-text-primary');
+            });
+            
+            filterBtns[0].classList.add('active', 'bg-primary', 'text-white');
+            filterBtns[0].classList.remove('bg-secondary', 'text-text-primary');
+        }
+
+        // Wishlist functionality
+        let wishlistItems = [];
+
+        function toggleWishlist(button) {
+            const productCard = button.closest('.product-card');
+            const productTitle = productCard.querySelector('h3').textContent;
+            const productPrice = productCard.querySelector('.text-2xl').textContent;
+            const productImage = productCard.querySelector('img').src;
+            
+            const isInWishlist = button.textContent === '💕';
+            
+            if (isInWishlist) {
+                // Remove from wishlist
+                button.textContent = '🤍';
+                wishlistItems = wishlistItems.filter(item => item.title !== productTitle);
+            } else {
+                // Add to wishlist
+                button.textContent = '💕';
+                wishlistItems.push({
+                    title: productTitle,
+                    price: productPrice,
+                    image: productImage
+                });
+            }
+            
+            updateWishlistDisplay();
+        }
+
+        function updateWishlistDisplay() {
+            const wishlistCount = document.getElementById('wishlistCount');
+            const wishlistItemsContainer = document.getElementById('wishlistItems');
+            
+            if (wishlistItems.length > 0) {
+                wishlistCount.textContent = wishlistItems.length;
+                wishlistCount.classList.remove('hidden');
+                
+                wishlistItemsContainer.innerHTML = wishlistItems.map(item => `
+                    <div class="flex items-center space-x-3 p-3 bg-background rounded-kawaii">
+                        <img src="${item.image}" alt="${item.title}" class="w-12 h-12 object-cover rounded-kawaii">
+                        <div class="flex-1">
+                            <h4 class="font-quicksand font-semibold text-sm text-text-primary">${item.title}</h4>
+                            <p class="text-primary font-semibold">${item.price}</p>
+                        </div>
+                        <button onclick="removeFromWishlist('${item.title}')" class="text-text-secondary hover:text-primary">
+                            ✕
+                        </button>
+                    </div>
+                `).join('');
+            } else {
+                wishlistCount.classList.add('hidden');
+                wishlistItemsContainer.innerHTML = `
+                    <p class="text-text-secondary text-center py-8">
+                        Your wishlist is empty. Start adding products you love! ✨
+                    </p>
+                `;
+            }
+        }
+
+        function removeFromWishlist(title) {
+            wishlistItems = wishlistItems.filter(item => item.title !== title);
+            
+            // Update heart icon
+            const products = document.querySelectorAll('.product-card');
+            products.forEach(product => {
+                const productTitle = product.querySelector('h3').textContent;
+                if (productTitle === title) {
+                    const heartBtn = product.querySelector('.wishlist-btn');
+                    heartBtn.textContent = '🤍';
+                }
+            });
+            
+            updateWishlistDisplay();
+        }
+
+        function toggleWishlistSidebar() {
+            const sidebar = document.getElementById('wishlistSidebar');
+            const overlay = document.getElementById('wishlistOverlay');
+            
+            if (sidebar.classList.contains('translate-x-full')) {
+                sidebar.classList.remove('translate-x-full');
+                overlay.classList.remove('opacity-0', 'invisible');
+            } else {
+                sidebar.classList.add('translate-x-full');
+                overlay.classList.add('opacity-0', 'invisible');
+            }
+        }
+
+        // Load more products functionality
+        function loadMoreProducts() {
+            // Simulate loading more products
+            const button = event.target.closest('button');
+            const originalText = button.innerHTML;
+            
+            button.innerHTML = '<span>Loading...</span><span>⏳</span>';
+            button.disabled = true;
+            
+            setTimeout(() => {
+                button.innerHTML = originalText;
+                button.disabled = false;
+                alert('More products coming soon! 💕');
+            }, 1500);
+        }
+
+        // Add fade-in animation to products on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.product-card').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            updateWishlistDisplay();
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

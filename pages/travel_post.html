@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Magical Munich Adventures - Digital Sanctuary</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="Join me on a kawaii-inspired journey through Munich, Germany! Discover hidden gems, aesthetic cafes, and practical travel tips wrapped in beautiful storytelling." />
+    <meta property="og:title" content="Magical Munich Adventures - Digital Sanctuary" />
+    <meta property="og:description" content="A dreamy travel diary featuring Munich's most aesthetic spots, practical tips, and downloadable travel guides." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1595867818082-083862f3d630?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fdigitalsa1182back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background font-inter">
+    <!-- Floating Navigation -->
+    <nav class="fixed top-6 left-1/2 transform -translate-x-1/2 z-50 bg-surface/80 backdrop-blur-kawaii rounded-full px-6 py-3 shadow-kawaii">
+        <div class="flex items-center space-x-6">
+            <a href="homepage.html" class="text-text-secondary hover:text-primary transition-all duration-300 font-quicksand">
+                <span class="hidden sm:inline">Home</span>
+                <span class="sm:hidden">🏠</span>
+            </a>
+            <a href="about.html" class="text-text-secondary hover:text-primary transition-all duration-300 font-quicksand">
+                <span class="hidden sm:inline">About</span>
+                <span class="sm:hidden">✨</span>
+            </a>
+            <a href="blog_post.html" class="text-text-secondary hover:text-primary transition-all duration-300 font-quicksand">
+                <span class="hidden sm:inline">Blog</span>
+                <span class="sm:hidden">📝</span>
+            </a>
+            <a href="shop.html" class="text-text-secondary hover:text-primary transition-all duration-300 font-quicksand">
+                <span class="hidden sm:inline">Shop</span>
+                <span class="sm:hidden">🛍️</span>
+            </a>
+            <a href="travel_post.html" class="text-primary hover:text-primary-600 transition-all duration-300 font-quicksand font-semibold">
+                <span class="hidden sm:inline">Travel</span>
+                <span class="sm:hidden">✈️</span>
+            </a>
+            <a href="gallery.html" class="text-text-secondary hover:text-primary transition-all duration-300 font-quicksand">
+                <span class="hidden sm:inline">Gallery</span>
+                <span class="sm:hidden">📸</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 bg-gradient-kawaii relative overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-20 left-10 w-16 h-16 bg-primary-200 rounded-full opacity-60 animate-gentle-bounce"></div>
+        <div class="absolute top-40 right-20 w-12 h-12 bg-accent-200 rounded-full opacity-50 animate-gentle-bounce" style="animation-delay: 0.5s;"></div>
+        <div class="absolute bottom-10 left-1/4 w-8 h-8 bg-secondary-300 rounded-full opacity-40 animate-gentle-bounce" style="animation-delay: 1s;"></div>
+        
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <!-- Breadcrumb -->
+                <div class="mb-6">
+                    <nav class="flex justify-center items-center space-x-2 text-sm text-text-secondary">
+                        <a href="homepage.html" class="hover:text-primary transition-colors duration-300">Home</a>
+                        <span>→</span>
+                        <a href="travel_post.html" class="hover:text-primary transition-colors duration-300">Travel</a>
+                        <span>→</span>
+                        <span class="text-primary">Munich Adventures</span>
+                    </nav>
+                </div>
+
+                <!-- Post Meta -->
+                <div class="mb-6">
+                    <div class="inline-flex items-center space-x-4 bg-surface/80 backdrop-blur-kawaii rounded-full px-6 py-3 shadow-soft">
+                        <div class="flex items-center space-x-2">
+                            <span class="text-lg">📍</span>
+                            <span class="font-quicksand font-semibold text-primary">Munich, Germany</span>
+                        </div>
+                        <div class="w-1 h-1 bg-text-secondary rounded-full"></div>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-lg">📅</span>
+                            <span class="text-text-secondary">September 2025</span>
+                        </div>
+                        <div class="w-1 h-1 bg-text-secondary rounded-full"></div>
+                        <div class="flex items-center space-x-2">
+                            <span class="text-lg">⏱️</span>
+                            <span class="text-text-secondary">8 min read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Title -->
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-quicksand font-bold text-gradient-primary mb-6 leading-tight">
+                    Magical Munich Adventures
+                </h1>
+                <p class="text-xl md:text-2xl text-text-secondary mb-8 font-quicksand">
+                    A kawaii guide to Bavaria's most enchanting city ✨
+                </p>
+                
+                <!-- Hero Image -->
+                <div class="relative max-w-3xl mx-auto">
+                    <div class="rounded-kawaii-xl overflow-hidden shadow-kawaii">
+                        <img src="https://images.unsplash.com/photo-1595867818082-083862f3d630?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Beautiful Munich cityscape with traditional architecture" class="w-full h-64 md:h-96 object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1680247/pexels-photo-1680247.jpeg?auto=compress&cs=tinysrgb&w=2940'; this.onerror=null;" />
+                    </div>
+                    <!-- Floating decorative elements around image -->
+                    <div class="absolute -top-4 -left-4 w-8 h-8 bg-primary rounded-full opacity-70 animate-gentle-bounce"></div>
+                    <div class="absolute -bottom-4 -right-4 w-6 h-6 bg-accent rounded-full opacity-60 animate-gentle-bounce" style="animation-delay: 0.3s;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Story Content -->
+    <section class="py-16 bg-background">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <!-- Introduction -->
+                <div class="card-kawaii mb-12">
+                    <div class="prose prose-lg max-w-none">
+                        <p class="text-lg text-text-secondary leading-relaxed mb-6">
+                            Hey beautiful souls! 💕 I'm so excited to share my latest adventure with you - a magical week in Munich that felt like stepping into a fairytale! From aesthetic cafes that look straight out of a Pinterest board to hidden gardens that made my kawaii heart sing, this trip was everything I dreamed of and more.
+                        </p>
+                        <p class="text-text-secondary leading-relaxed mb-6">
+                            Munich has this incredible way of blending traditional Bavarian charm with modern sophistication, creating the perfect backdrop for both Instagram-worthy moments and genuine cultural experiences. Whether you're a fellow digital nomad looking for your next destination or just dreaming of European adventures, I've got you covered with all the practical tips wrapped in aesthetic inspiration! ✨
+                        </p>
+                        
+                        <!-- Quick Stats -->
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+                            <div class="text-center p-4 bg-primary-50 rounded-kawaii">
+                                <div class="text-2xl mb-2">🏰</div>
+                                <div class="font-quicksand font-semibold text-primary">12</div>
+                                <div class="text-sm text-text-secondary">Castles Visited</div>
+                            </div>
+                            <div class="text-center p-4 bg-secondary-50 rounded-kawaii">
+                                <div class="text-2xl mb-2">☕</div>
+                                <div class="font-quicksand font-semibold text-primary">8</div>
+                                <div class="text-sm text-text-secondary">Aesthetic Cafes</div>
+                            </div>
+                            <div class="text-center p-4 bg-accent-50 rounded-kawaii">
+                                <div class="text-2xl mb-2">📸</div>
+                                <div class="font-quicksand font-semibold text-primary">247</div>
+                                <div class="text-sm text-text-secondary">Photos Taken</div>
+                            </div>
+                            <div class="text-center p-4 bg-primary-50 rounded-kawaii">
+                                <div class="text-2xl mb-2">💰</div>
+                                <div class="font-quicksand font-semibold text-primary">€45</div>
+                                <div class="text-sm text-text-secondary">Daily Budget</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Photo Gallery -->
+                <div class="mb-16">
+                    <h2 class="text-3xl font-quicksand font-bold text-gradient-primary mb-8 text-center">
+                        Photo Gallery ✨
+                    </h2>
+                    
+                    <!-- Main Gallery Display -->
+                    <div class="card-kawaii mb-6">
+                        <div class="relative">
+                            <div id="main-gallery-image" class="rounded-kawaii overflow-hidden">
+                                <img id="gallery-main-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Munich Marienplatz with beautiful architecture" class="w-full h-64 md:h-96 object-cover transition-all duration-300" loading="lazy" />
+                            </div>
+                            
+                            <!-- Gallery Navigation -->
+                            <button id="prev-btn" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-surface/80 backdrop-blur-kawaii rounded-full p-3 shadow-soft hover:shadow-kawaii transition-all duration-300">
+                                <span class="text-xl">←</span>
+                            </button>
+                            <button id="next-btn" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-surface/80 backdrop-blur-kawaii rounded-full p-3 shadow-soft hover:shadow-kawaii transition-all duration-300">
+                                <span class="text-xl">→</span>
+                            </button>
+                            
+                            <!-- Image Counter -->
+                            <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 bg-surface/80 backdrop-blur-kawaii rounded-full px-4 py-2 shadow-soft">
+                                <span id="image-counter" class="text-sm font-quicksand font-semibold text-primary">1 / 6</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Image Caption -->
+                        <div class="mt-4 text-center">
+                            <p id="image-caption" class="text-text-secondary font-quicksand">
+                                The iconic Marienplatz - where every corner looks like a postcard! 💕
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Thumbnail Gallery -->
+                    <div class="flex space-x-3 overflow-x-auto pb-4">
+                        <div class="gallery-thumb active flex-shrink-0 cursor-pointer rounded-kawaii overflow-hidden border-2 border-primary shadow-soft" data-index="0">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Marienplatz thumbnail" class="w-20 h-20 object-cover" loading="lazy" />
+                        </div>
+                        <div class="gallery-thumb flex-shrink-0 cursor-pointer rounded-kawaii overflow-hidden border-2 border-transparent hover:border-primary transition-all duration-300" data-index="1">
+                            <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Neuschwanstein Castle thumbnail" class="w-20 h-20 object-cover" loading="lazy" />
+                        </div>
+                        <div class="gallery-thumb flex-shrink-0 cursor-pointer rounded-kawaii overflow-hidden border-2 border-transparent hover:border-primary transition-all duration-300" data-index="2">
+                            <img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Munich cafe thumbnail" class="w-20 h-20 object-cover" loading="lazy" />
+                        </div>
+                        <div class="gallery-thumb flex-shrink-0 cursor-pointer rounded-kawaii overflow-hidden border-2 border-transparent hover:border-primary transition-all duration-300" data-index="3">
+                            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3" alt="English Garden thumbnail" class="w-20 h-20 object-cover" loading="lazy" />
+                        </div>
+                        <div class="gallery-thumb flex-shrink-0 cursor-pointer rounded-kawaii overflow-hidden border-2 border-transparent hover:border-primary transition-all duration-300" data-index="4">
+                            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Munich food thumbnail" class="w-20 h-20 object-cover" loading="lazy" />
+                        </div>
+                        <div class="gallery-thumb flex-shrink-0 cursor-pointer rounded-kawaii overflow-hidden border-2 border-transparent hover:border-primary transition-all duration-300" data-index="5">
+                            <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Munich sunset thumbnail" class="w-20 h-20 object-cover" loading="lazy" />
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Travel Diary Entries -->
+                <div class="mb-16">
+                    <h2 class="text-3xl font-quicksand font-bold text-gradient-primary mb-8 text-center">
+                        My Travel Diary 📖
+                    </h2>
+                    
+                    <!-- Day 1 Entry -->
+                    <div class="card-kawaii mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center">
+                                <span class="text-2xl">🌅</span>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center space-x-3 mb-3">
+                                    <h3 class="text-xl font-quicksand font-bold text-primary">Day 1: First Impressions</h3>
+                                    <span class="text-sm text-text-secondary bg-secondary-100 px-3 py-1 rounded-full">September 15, 2025</span>
+                                </div>
+                                <p class="text-text-secondary leading-relaxed mb-4">
+                                    Arrived in Munich this morning and I'm already in love! 💕 The train ride from the airport was so smooth, and seeing the city unfold through the window felt like watching a movie. My first stop was obviously Marienplatz - I mean, how could I resist that iconic Glockenspiel? The architecture is absolutely breathtaking, and every building looks like it belongs in a fairytale.
+                                </p>
+                                <p class="text-text-secondary leading-relaxed">
+                                    Found the cutest little cafe called "Café Luitpold" for my first Munich coffee experience. Their pastries are works of art, and the interior has this perfect blend of traditional and modern aesthetics that made my kawaii heart sing! Already planning to come back tomorrow. ☕✨
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 3 Entry -->
+                    <div class="card-kawaii mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center">
+                                <span class="text-2xl">🏰</span>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center space-x-3 mb-3">
+                                    <h3 class="text-xl font-quicksand font-bold text-primary">Day 3: Castle Dreams Come True</h3>
+                                    <span class="text-sm text-text-secondary bg-secondary-100 px-3 py-1 rounded-full">September 17, 2025</span>
+                                </div>
+                                <p class="text-text-secondary leading-relaxed mb-4">
+                                    Today was the day I've been dreaming about - Neuschwanstein Castle! 🏰 The early morning train to Füssen was so worth it. The castle literally looks like it jumped out of a Disney movie (which makes sense since it inspired Sleeping Beauty's castle!). The views from the Marienbrücke bridge were absolutely magical.
+                                </p>
+                                <p class="text-text-secondary leading-relaxed">
+                                    Pro tip: Book your tickets online in advance! I almost missed out because of the crowds. The audio tour was fascinating - learning about King Ludwig II's vision made the whole experience even more enchanting. Spent the afternoon in the village below, which was equally charming with its traditional Bavarian houses and flower boxes. 🌸
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Day 5 Entry -->
+                    <div class="card-kawaii mb-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-16 h-16 bg-secondary-100 rounded-full flex items-center justify-center">
+                                <span class="text-2xl">🌳</span>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center space-x-3 mb-3">
+                                    <h3 class="text-xl font-quicksand font-bold text-primary">Day 5: Garden Paradise</h3>
+                                    <span class="text-sm text-text-secondary bg-secondary-100 px-3 py-1 rounded-full">September 19, 2025</span>
+                                </div>
+                                <p class="text-text-secondary leading-relaxed mb-4">
+                                    Spent the most peaceful day at the English Garden (Englischer Garten) - it's even bigger than Central Park! 🌳 Found the perfect spot by the Kleinhesseloher See lake with my book and some takeaway coffee. Watching the locals surf at Eisbach was incredible - who knew you could surf in the middle of a city?!
+                                </p>
+                                <p class="text-text-secondary leading-relaxed">
+                                    The Chinese Tower beer garden was such a fun cultural experience. Even though I don't drink beer, the atmosphere was amazing and the pretzels were HUGE! Made friends with a lovely local couple who gave me the best recommendations for tomorrow's adventures. This is why I love solo travel - you meet the most wonderful people! 💕
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Practical Tips Section -->
+                <div class="mb-16">
+                    <h2 class="text-3xl font-quicksand font-bold text-gradient-primary mb-8 text-center">
+                        Practical Travel Tips 💡
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Transportation Tips -->
+                        <div class="card-kawaii">
+                            <div class="flex items-center space-x-3 mb-4">
+                                <span class="text-2xl">🚇</span>
+                                <h3 class="text-xl font-quicksand font-bold text-primary">Getting Around</h3>
+                            </div>
+                            <ul class="space-y-3 text-text-secondary">
+                                <li class="flex items-start space-x-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span>Get the MVG app for easy public transport navigation</span>
+                                </li>
+                                <li class="flex items-start space-x-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span>Day passes are €8.80 and cover all zones within Munich</span>
+                                </li>
+                                <li class="flex items-start space-x-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span>Rent a bike from MVG Rad - perfect for exploring the city center</span>
+                                </li>
+                                <li class="flex items-start space-x-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span>Walking is amazing here - most attractions are within walking distance</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Budget Tips -->
+                        <div class="card-kawaii">
+                            <div class="flex items-center space-x-3 mb-4">
+                                <span class="text-2xl">💰</span>
+                                <h3 class="text-xl font-quicksand font-bold text-primary">Budget Breakdown</h3>
+                            </div>
+                            <ul class="space-y-3 text-text-secondary">
+                                <li class="flex justify-between">
+                                    <span>Accommodation (hostel)</span>
+                                    <span class="font-semibold">€25/night</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span>Food (mix of restaurants & cafes)</span>
+                                    <span class="font-semibold">€30/day</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span>Transportation</span>
+                                    <span class="font-semibold">€9/day</span>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span>Attractions & activities</span>
+                                    <span class="font-semibold">€15/day</span>
+                                </li>
+                                <li class="border-t border-secondary-200 pt-2 flex justify-between font-semibold text-primary">
+                                    <span>Total daily budget</span>
+                                    <span>€79</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Food Recommendations -->
+                        <div class="card-kawaii">
+                            <div class="flex items-center space-x-3 mb-4">
+                                <span class="text-2xl">🍽️</span>
+                                <h3 class="text-xl font-quicksand font-bold text-primary">Must-Try Food</h3>
+                            </div>
+                            <ul class="space-y-3 text-text-secondary">
+                                <li class="flex items-start space-x-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span><strong>Weisswurst:</strong> Traditional Bavarian white sausage (before noon only!)</span>
+                                </li>
+                                <li class="flex items-start space-x-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span><strong>Pretzels:</strong> Get them fresh from any bakery - so much better than expected!</span>
+                                </li>
+                                <li class="flex items-start space-x-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span><strong>Schnitzel:</strong> Try it at Figlmüller for the authentic experience</span>
+                                </li>
+                                <li class="flex items-start space-x-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span><strong>Apfelstrudel:</strong> Café Central has the most aesthetic presentation</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Packing Essentials -->
+                        <div class="card-kawaii">
+                            <div class="flex items-center space-x-3 mb-4">
+                                <span class="text-2xl">🎒</span>
+                                <h3 class="text-xl font-quicksand font-bold text-primary">Packing Essentials</h3>
+                            </div>
+                            <ul class="space-y-3 text-text-secondary">
+                                <li class="flex items-start space-x-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span>Comfortable walking shoes (you'll walk A LOT!)</span>
+                                </li>
+                                <li class="flex items-start space-x-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span>Light rain jacket - weather can be unpredictable</span>
+                                </li>
+                                <li class="flex items-start space-x-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span>Portable phone charger for all those Instagram photos</span>
+                                </li>
+                                <li class="flex items-start space-x-2">
+                                    <span class="text-accent mt-1">•</span>
+                                    <span>Reusable water bottle - stay hydrated while exploring</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Downloadable Resources -->
+                <div class="mb-16">
+                    <h2 class="text-3xl font-quicksand font-bold text-gradient-primary mb-8 text-center">
+                        Free Travel Resources 📋
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Munich Itinerary -->
+                        <div class="card-kawaii text-center group cursor-pointer transform hover:scale-105 transition-all duration-300">
+                            <div class="text-4xl mb-4">📅</div>
+                            <h3 class="text-lg font-quicksand font-bold text-primary mb-3">7-Day Munich Itinerary</h3>
+                            <p class="text-text-secondary mb-4 text-sm">
+                                Day-by-day guide with all my favorite spots, timing tips, and hidden gems.
+                            </p>
+                            <button class="btn-secondary w-full group-hover:shadow-kawaii transition-all duration-300">
+                                Download PDF ✨
+                            </button>
+                        </div>
+
+                        <!-- Packing Checklist -->
+                        <div class="card-kawaii text-center group cursor-pointer transform hover:scale-105 transition-all duration-300">
+                            <div class="text-4xl mb-4">🎒</div>
+                            <h3 class="text-lg font-quicksand font-bold text-primary mb-3">Ultimate Packing List</h3>
+                            <p class="text-text-secondary mb-4 text-sm">
+                                Complete checklist for European city breaks with seasonal variations.
+                            </p>
+                            <button class="btn-secondary w-full group-hover:shadow-kawaii transition-all duration-300">
+                                Download PDF ✨
+                            </button>
+                        </div>
+
+                        <!-- Budget Tracker -->
+                        <div class="card-kawaii text-center group cursor-pointer transform hover:scale-105 transition-all duration-300">
+                            <div class="text-4xl mb-4">💰</div>
+                            <h3 class="text-lg font-quicksand font-bold text-primary mb-3">Travel Budget Tracker</h3>
+                            <p class="text-text-secondary mb-4 text-sm">
+                                Printable budget planner to track expenses and stay on budget.
+                            </p>
+                            <button class="btn-secondary w-full group-hover:shadow-kawaii transition-all duration-300">
+                                Download PDF ✨
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Location Map -->
+                <div class="mb-16">
+                    <h2 class="text-3xl font-quicksand font-bold text-gradient-primary mb-8 text-center">
+                        Places I Visited 🗺️
+                    </h2>
+                    
+                    <div class="card-kawaii">
+                        <!-- Map Placeholder -->
+                        <div class="relative bg-gradient-to-br from-primary-50 to-secondary-50 rounded-kawaii h-64 md:h-96 flex items-center justify-center mb-6">
+                            <div class="text-center">
+                                <div class="text-6xl mb-4">🗺️</div>
+                                <p class="text-lg font-quicksand font-semibold text-primary mb-2">Interactive Munich Map</p>
+                                <p class="text-text-secondary">Click on the pins to see photos and tips for each location!</p>
+                            </div>
+                            
+                            <!-- Map Pins -->
+                            <div class="absolute top-1/4 left-1/3 w-4 h-4 bg-primary rounded-full shadow-soft animate-gentle-bounce cursor-pointer" title="Marienplatz"></div>
+                            <div class="absolute top-1/2 right-1/4 w-4 h-4 bg-accent rounded-full shadow-soft animate-gentle-bounce cursor-pointer" title="English Garden" style="animation-delay: 0.5s;"></div>
+                            <div class="absolute bottom-1/3 left-1/2 w-4 h-4 bg-secondary-400 rounded-full shadow-soft animate-gentle-bounce cursor-pointer" title="Neuschwanstein Castle" style="animation-delay: 1s;"></div>
+                        </div>
+                        
+                        <!-- Location List -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="flex items-center space-x-3 p-3 bg-primary-50 rounded-kawaii">
+                                <span class="text-xl">🏛️</span>
+                                <div>
+                                    <h4 class="font-quicksand font-semibold text-primary">Marienplatz</h4>
+                                    <p class="text-sm text-text-secondary">Historic city center & Glockenspiel</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-3 p-3 bg-accent-50 rounded-kawaii">
+                                <span class="text-xl">🌳</span>
+                                <div>
+                                    <h4 class="font-quicksand font-semibold text-primary">English Garden</h4>
+                                    <p class="text-sm text-text-secondary">Urban oasis & surfing spot</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-3 p-3 bg-secondary-50 rounded-kawaii">
+                                <span class="text-xl">🏰</span>
+                                <div>
+                                    <h4 class="font-quicksand font-semibold text-primary">Neuschwanstein Castle</h4>
+                                    <p class="text-sm text-text-secondary">Fairytale castle day trip</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-3 p-3 bg-primary-50 rounded-kawaii">
+                                <span class="text-xl">☕</span>
+                                <div>
+                                    <h4 class="font-quicksand font-semibold text-primary">Café Luitpold</h4>
+                                    <p class="text-sm text-text-secondary">Traditional Bavarian cafe</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Related Destinations -->
+                <div class="mb-16">
+                    <h2 class="text-3xl font-quicksand font-bold text-gradient-primary mb-8 text-center">
+                        More German Adventures 🇩🇪
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Berlin Post -->
+                        <div class="card-kawaii group cursor-pointer transform hover:scale-105 transition-all duration-300">
+                            <div class="relative overflow-hidden rounded-kawaii mb-4">
+                                <img src="https://images.unsplash.com/photo-1587330979470-3016b6702d89?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Berlin Brandenburg Gate" class="w-full h-40 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/2570063/pexels-photo-2570063.jpeg?auto=compress&cs=tinysrgb&w=2940'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 bg-primary text-white px-2 py-1 rounded-full text-xs font-quicksand">
+                                    Coming Soon
+                                </div>
+                            </div>
+                            <h3 class="text-lg font-quicksand font-bold text-primary mb-2">Berlin Vibes</h3>
+                            <p class="text-text-secondary text-sm mb-3">
+                                Street art, history, and the coolest neighborhoods in Germany's capital.
+                            </p>
+                            <div class="flex items-center text-primary font-quicksand font-semibold text-sm">
+                                <span>Read More</span>
+                                <span class="ml-2 group-hover:sparkle-animation">✨</span>
+                            </div>
+                        </div>
+
+                        <!-- Hamburg Post -->
+                        <div class="card-kawaii group cursor-pointer transform hover:scale-105 transition-all duration-300">
+                            <div class="relative overflow-hidden rounded-kawaii mb-4">
+                                <img src="https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Hamburg harbor and canals" class="w-full h-40 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2018/07/15/12/15/hamburg-3539906_1280.jpg'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 bg-accent text-white px-2 py-1 rounded-full text-xs font-quicksand">
+                                    Coming Soon
+                                </div>
+                            </div>
+                            <h3 class="text-lg font-quicksand font-bold text-primary mb-2">Hamburg Harbor</h3>
+                            <p class="text-text-secondary text-sm mb-3">
+                                Maritime charm, warehouse districts, and the most beautiful canals.
+                            </p>
+                            <div class="flex items-center text-primary font-quicksand font-semibold text-sm">
+                                <span>Read More</span>
+                                <span class="ml-2 group-hover:sparkle-animation">🌊</span>
+                            </div>
+                        </div>
+
+                        <!-- Cologne Post -->
+                        <div class="card-kawaii group cursor-pointer transform hover:scale-105 transition-all duration-300">
+                            <div class="relative overflow-hidden rounded-kawaii mb-4">
+                                <img src="https://images.unsplash.com/photo-1513581166391-887a96ddeafd?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Cologne Cathedral" class="w-full h-40 object-cover group-hover:scale-110 transition-transform duration-300" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1680247/pexels-photo-1680247.jpeg?auto=compress&cs=tinysrgb&w=2940'; this.onerror=null;" />
+                                <div class="absolute top-3 right-3 bg-secondary-400 text-white px-2 py-1 rounded-full text-xs font-quicksand">
+                                    Coming Soon
+                                </div>
+                            </div>
+                            <h3 class="text-lg font-quicksand font-bold text-primary mb-2">Cologne Cathedral</h3>
+                            <p class="text-text-secondary text-sm mb-3">
+                                Gothic architecture, Rhine river walks, and amazing museums.
+                            </p>
+                            <div class="flex items-center text-primary font-quicksand font-semibold text-sm">
+                                <span>Read More</span>
+                                <span class="ml-2 group-hover:sparkle-animation">⛪</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Sharing & Comments -->
+                <div class="mb-16">
+                    <div class="card-kawaii">
+                        <div class="text-center mb-8">
+                            <h3 class="text-2xl font-quicksand font-bold text-gradient-primary mb-4">
+                                Share the Magic ✨
+                            </h3>
+                            <p class="text-text-secondary mb-6">
+                                Did this post inspire your next adventure? Share it with your travel-loving friends!
+                            </p>
+                            
+                            <!-- Social Share Buttons -->
+                            <div class="flex justify-center space-x-4 mb-8">
+                                <button class="bg-primary-100 hover:bg-primary-200 text-primary px-6 py-3 rounded-full font-quicksand font-semibold transition-all duration-300 hover:shadow-soft">
+                                    📱 Share on Instagram
+                                </button>
+                                <button class="bg-secondary-100 hover:bg-secondary-200 text-primary px-6 py-3 rounded-full font-quicksand font-semibold transition-all duration-300 hover:shadow-soft">
+                                    🐦 Tweet This
+                                </button>
+                                <button class="bg-accent-100 hover:bg-accent-200 text-primary px-6 py-3 rounded-full font-quicksand font-semibold transition-all duration-300 hover:shadow-soft">
+                                    📌 Pin It
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Comment Section -->
+                        <div class="border-t border-secondary-200 pt-8">
+                            <h4 class="text-xl font-quicksand font-bold text-primary mb-6">
+                                Let's Chat! 💬
+                            </h4>
+                            
+                            <!-- Comment Form -->
+                            <form class="space-y-4 mb-8">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <input type="text" placeholder="Your Name" class="input-kawaii" required />
+                                    <input type="email" placeholder="your.email@example.com" class="input-kawaii" required />
+                                </div>
+                                <textarea placeholder="Share your thoughts, questions, or your own Munich experiences! I'd love to hear from you 💕" rows="4" class="input-kawaii w-full resize-none" required></textarea>
+                                <button type="submit" class="btn-primary">
+                                    Post Comment ✨
+                                </button>
+                            </form>
+                            
+                            <!-- Sample Comments -->
+                            <div class="space-y-6">
+                                <div class="flex space-x-4">
+                                    <div class="flex-shrink-0 w-10 h-10 bg-primary-200 rounded-full flex items-center justify-center">
+                                        <span class="text-sm">👩</span>
+                                    </div>
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <span class="font-quicksand font-semibold text-primary">Emma</span>
+                                            <span class="text-xs text-text-secondary">2 days ago</span>
+                                        </div>
+                                        <p class="text-text-secondary text-sm">
+                                            This post is absolutely gorgeous! Your photos make me want to book a flight to Munich right now. The castle looks like something out of a fairytale! 🏰✨
+                                        </p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex space-x-4">
+                                    <div class="flex-shrink-0 w-10 h-10 bg-accent-200 rounded-full flex items-center justify-center">
+                                        <span class="text-sm">🧑</span>
+                                    </div>
+                                    <div class="flex-1">
+                                        <div class="flex items-center space-x-2 mb-2">
+                                            <span class="font-quicksand font-semibold text-primary">Alex</span>
+                                            <span class="text-xs text-text-secondary">1 day ago</span>
+                                        </div>
+                                        <p class="text-text-secondary text-sm">
+                                            Thank you for the budget breakdown! Super helpful for planning my own trip. Did you find the hostels safe for solo female travelers?
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-surface py-12">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <div class="mb-6">
+                    <h3 class="text-2xl font-quicksand font-bold text-gradient-primary mb-2">Digital Sanctuary</h3>
+                    <p class="text-text-secondary">Where gentle growth meets aesthetic living</p>
+                </div>
+                
+                <!-- Social Links -->
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="javascript:void(0)" class="text-2xl hover:text-primary transition-colors duration-300">📧</a>
+                    <a href="javascript:void(0)" class="text-2xl hover:text-primary transition-colors duration-300">📱</a>
+                    <a href="javascript:void(0)" class="text-2xl hover:text-primary transition-colors duration-300">🐦</a>
+                    <a href="javascript:void(0)" class="text-2xl hover:text-primary transition-colors duration-300">📷</a>
+                </div>
+                
+                <!-- Footer Navigation -->
+                <div class="flex flex-wrap justify-center space-x-6 mb-8 text-sm">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Home</a>
+                    <a href="about.html" class="text-text-secondary hover:text-primary transition-colors duration-300">About</a>
+                    <a href="blog_post.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Blog</a>
+                    <a href="shop.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Shop</a>
+                    <a href="travel_post.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Travel</a>
+                    <a href="gallery.html" class="text-text-secondary hover:text-primary transition-colors duration-300">Gallery</a>
+                </div>
+                
+                <div class="border-t border-secondary-200 pt-6">
+                    <p class="text-text-secondary text-sm">
+                        © 2025 Digital Sanctuary. Made with 💕 and lots of kawaii energy.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="fixed bottom-6 right-6 flex flex-col space-y-3 z-40">
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="w-12 h-12 bg-primary text-white rounded-full shadow-kawaii hover:shadow-soft transition-all duration-300 flex items-center justify-center text-lg hover:scale-110">
+            ⬆️
+        </button>
+        <a href="javascript:void(0)" class="w-12 h-12 bg-accent text-white rounded-full shadow-kawaii hover:shadow-soft transition-all duration-300 flex items-center justify-center text-lg hover:scale-110">
+            💬
+        </a>
+    </div>
+
+    <script>
+        // Gallery functionality
+        const galleryImages = [
+            {
+                src: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3',
+                caption: 'The iconic Marienplatz - where every corner looks like a postcard! 💕',
+                alt: 'Munich Marienplatz with beautiful architecture'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1571115764595-644a1f56a55c?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3',
+                caption: 'Neuschwanstein Castle - a real-life fairytale come true! 🏰',
+                alt: 'Neuschwanstein Castle in Bavaria'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1590736969955-71cc94901144?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3',
+                caption: 'Cozy Munich cafe with the most aesthetic pastries ☕✨',
+                alt: 'Traditional Munich cafe interior'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1559827260-dc66d52bef19?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3',
+                caption: 'English Garden - my peaceful escape in the heart of the city 🌳',
+                alt: 'English Garden Munich with lake view'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3',
+                caption: 'Traditional Bavarian feast - every bite was pure heaven! 🍽️',
+                alt: 'Traditional Bavarian food spread'
+            },
+            {
+                src: 'https://images.unsplash.com/photo-1516483638261-f4dbaf036963?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3',
+                caption: 'Golden hour over Munich - the perfect end to magical days 🌅',
+                alt: 'Munich sunset cityscape'
+            }
+        ];
+
+        let currentImageIndex = 0;
+        const mainImg = document.getElementById('gallery-main-img');
+        const imageCaption = document.getElementById('image-caption');
+        const imageCounter = document.getElementById('image-counter');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const thumbnails = document.querySelectorAll('.gallery-thumb');
+
+        function updateGallery(index) {
+            currentImageIndex = index;
+            const image = galleryImages[index];
+            
+            mainImg.src = image.src;
+            mainImg.alt = image.alt;
+            imageCaption.textContent = image.caption;
+            imageCounter.textContent = `${index + 1} / ${galleryImages.length}`;
+            
+            // Update thumbnail active state
+            thumbnails.forEach((thumb, i) => {
+                if (i === index) {
+                    thumb.classList.add('active', 'border-primary');
+                    thumb.classList.remove('border-transparent');
+                } else {
+                    thumb.classList.remove('active', 'border-primary');
+                    thumb.classList.add('border-transparent');
+                }
+            });
+        }
+
+        // Navigation buttons
+        prevBtn.addEventListener('click', () => {
+            const newIndex = currentImageIndex > 0 ? currentImageIndex - 1 : galleryImages.length - 1;
+            updateGallery(newIndex);
+        });
+
+        nextBtn.addEventListener('click', () => {
+            const newIndex = currentImageIndex < galleryImages.length - 1 ? currentImageIndex + 1 : 0;
+            updateGallery(newIndex);
+        });
+
+        // Thumbnail clicks
+        thumbnails.forEach((thumb, index) => {
+            thumb.addEventListener('click', () => {
+                updateGallery(index);
+            });
+        });
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') {
+                prevBtn.click();
+            } else if (e.key === 'ArrowRight') {
+                nextBtn.click();
+            }
+        });
+
+        // Touch/swipe support for mobile
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        mainImg.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].screenX;
+        });
+
+        mainImg.addEventListener('touchend', (e) => {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipe();
+        });
+
+        function handleSwipe() {
+            const swipeThreshold = 50;
+            const diff = touchStartX - touchEndX;
+            
+            if (Math.abs(diff) > swipeThreshold) {
+                if (diff > 0) {
+                    // Swipe left - next image
+                    nextBtn.click();
+                } else {
+                    // Swipe right - previous image
+                    prevBtn.click();
+                }
+            }
+        }
+
+        // Download buttons functionality
+        document.querySelectorAll('.card-kawaii button').forEach(button => {
+            if (button.textContent.includes('Download PDF')) {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const resourceName = this.closest('.card-kawaii').querySelector('h3').textContent;
+                    alert(`Thank you for your interest in "${resourceName}"! 💕 The download will start shortly.`);
+                });
+            }
+        });
+
+        // Comment form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = this.querySelector('input[type="text"]').value;
+            if (name) {
+                alert(`Thank you for your comment, ${name}! 💕 I'll respond soon!`);
+                this.reset();
+            }
+        });
+
+        // Social sharing buttons
+        document.querySelectorAll('button[class*="bg-primary-100"], button[class*="bg-secondary-100"], button[class*="bg-accent-100"]').forEach(button => {
+            button.addEventListener('click', function() {
+                const platform = this.textContent.includes('Instagram') ? 'Instagram' : 
+                               this.textContent.includes('Tweet') ? 'Twitter' : 'Pinterest';
+                alert(`Opening ${platform} to share this magical Munich adventure! ✨`);
+            });
+        });
+
+        // Map pin interactions
+        document.querySelectorAll('[title]').forEach(pin => {
+            pin.addEventListener('click', function() {
+                const location = this.getAttribute('title');
+                alert(`📍 ${location}\n\nClick to see more photos and tips for this location! 💕`);
+            });
+        });
+
+        // Add sparkle animation to elements on hover
+        document.querySelectorAll('.group').forEach(element => {
+            element.addEventListener('mouseenter', function() {
+                const sparkleElements = this.querySelectorAll('.group-hover\\:sparkle-animation');
+                sparkleElements.forEach(sparkle => {
+                    sparkle.classList.add('sparkle-animation');
+                    setTimeout(() => {
+                        sparkle.classList.remove('sparkle-animation');
+                    }, 400);
+                });
+            });
+        });
+
+        // Add gentle fade-in animation to cards on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card-kawaii').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Auto-advance gallery (optional)
+        let autoAdvanceInterval;
+        
+        function startAutoAdvance() {
+            autoAdvanceInterval = setInterval(() => {
+                nextBtn.click();
+            }, 5000); // Change image every 5 seconds
+        }
+
+        function stopAutoAdvance() {
+            clearInterval(autoAdvanceInterval);
+        }
+
+        // Start auto-advance when page loads
+        // startAutoAdvance();
+
+        // Stop auto-advance when user interacts with gallery
+        [prevBtn, nextBtn, ...thumbnails].forEach(element => {
+            element.addEventListener('click', stopAutoAdvance);
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
